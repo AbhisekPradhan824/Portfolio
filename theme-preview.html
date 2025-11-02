@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme Preview - Abhisek Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f5f5f5;
+            padding: 40px 0;
+        }
+        .theme-preview-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: 800;
+        }
+        .theme-showcase {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        .theme-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .theme-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        }
+        .theme-header {
+            padding: 20px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 100px;
+        }
+        .theme-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        .theme-icon {
+            font-size: 2.5rem;
+        }
+        .theme-content {
+            padding: 20px;
+        }
+        .theme-preview-colors {
+            display: flex;
+            gap: 10px;
+            margin: 15px 0;
+        }
+        .color-box {
+            flex: 1;
+            height: 50px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+        }
+        .theme-description {
+            color: #666;
+            font-size: 0.95rem;
+            margin: 10px 0;
+        }
+        .apply-btn {
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .theme-comparison {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            margin-top: 50px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .sample-element {
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="theme-preview-container">
+        <h1>🎨 Portfolio Theme Gallery</h1>
+        
+        <div class="theme-showcase" id="themeShowcase"></div>
+
+        <div class="theme-comparison">
+            <h2>Sample Components</h2>
+            <div class="comparison-grid" id="comparisonGrid"></div>
+        </div>
+    </div>
+
+    <script>
+        const THEMES = [
+            {
+                id: 'purple',
+                name: 'Purple Gradient',
+                icon: '🟣',
+                colors: ['#667eea', '#764ba2'],
+                description: 'Modern and professional gradient design'
+            },
+            {
+                id: 'ocean',
+                name: 'Ocean Blue',
+                icon: '🌊',
+                colors: ['#0084ff', '#00d4ff'],
+                description: 'Fresh and calming ocean-inspired colors'
+            },
+            {
+                id: 'sunset',
+                name: 'Sunset',
+                icon: '🌅',
+                colors: ['#ff6b6b', '#ffa502'],
+                description: 'Warm and vibrant sunset palette'
+            },
+            {
+                id: 'forest',
+                name: 'Forest Green',
+                icon: '🌲',
+                colors: ['#2ecc71', '#27ae60'],
+                description: 'Natural and eco-friendly green theme'
+            },
+            {
+                id: 'cyberpunk',
+                name: 'Cyberpunk',
+                icon: '⚡',
+                colors: ['#ff006e', '#8338ec'],
+                description: 'Bold and futuristic neon aesthetics'
+            },
+            {
+                id: 'coral',
+                name: 'Coral Dream',
+                icon: '🪸',
+                colors: ['#ff7675', '#ff5c93'],
+                description: 'Soft and dreamy coral tones'
+            },
+            {
+                id: 'mint',
+                name: 'Mint Fresh',
+                icon: '🌿',
+                colors: ['#00d4aa', '#13c2c2'],
+                description: 'Fresh and clean mint green palette'
+            },
+            {
+                id: 'royal',
+                name: 'Royal Purple',
+                icon: '👑',
+                colors: ['#722ed1', '#9254de'],
+                description: 'Elegant and sophisticated purple design'
+            }
+        ];
+
+        function renderThemeShowcase() {
+            const showcase = document.getElementById('themeShowcase');
+            
+            THEMES.forEach(theme => {
+                const card = document.createElement('div');
+                card.className = 'theme-card';
+                
+                let colorsHTML = '';
+                theme.colors.forEach(color => {
+                    colorsHTML += `<div class="color-box" style="background: ${color};">${color}</div>`;
+                });
+
+                card.innerHTML = `
+                    <div class="theme-header" style="background: linear-gradient(135deg, ${theme.colors[0]} 0%, ${theme.colors[1]} 100%);">
+                        <div>
+                            <div class="theme-title">${theme.name}</div>
+                        </div>
+                        <div class="theme-icon">${theme.icon}</div>
+                    </div>
+                    <div class="theme-content">
+                        <p class="theme-description">${theme.description}</p>
+                        <div class="theme-preview-colors">
+                            ${colorsHTML}
+                        </div>
+                        <button class="apply-btn" style="background: linear-gradient(135deg, ${theme.colors[0]} 0%, ${theme.colors[1]} 100%); color: white;" onclick="applyTheme('${theme.id}')">
+                            Apply Theme →
+                        </button>
+                                    </div>
+                `;
+                showcase.appendChild(card);
+            });
+        }
+
+        function renderComparison() {
+            const grid = document.getElementById('comparisonGrid');
+            
+            THEMES.forEach(theme => {
+                const colors = theme.colors;
+                const element = document.createElement('div');
+                element.style.cssText = `
+                    background: linear-gradient(135deg, ${colors[0]} 0%, ${colors[1]} 100%);
+                    color: white;
+                `;
+                element.className = 'sample-element';
+                element.innerHTML = `
+                    <div style="font-size: 2rem; margin-bottom: 10px;">${theme.icon}</div>
+                    <div>${theme.name}</div>
+                `;
+                grid.appendChild(element);
+            });
+        }
+
+        function applyTheme(themeId) {
+            localStorage.setItem('theme', themeId);
+            alert(`Theme "${themeId}" saved! Go back to portfolio to see the changes.`);
+            // Redirect to home
+            window.location.href = 'index.html';
+        }
+
+        // Initialize
+        renderThemeShowcase();
+        renderComparison();
+    </script>
+</body>
+</html>

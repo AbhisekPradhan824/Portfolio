@@ -1,0 +1,479 @@
+/* ============================================
+   COLORFUL THEME SYSTEM
+   ============================================ */
+
+/* ============================================
+   THEME 1: PURPLE GRADIENT (Default)
+   ============================================ */
+:root.theme-purple {
+    --primary-color: #667eea;
+    --secondary-color: #764ba2;
+    --tertiary-color: #f093fb;
+    --accent-1: #a8edea;
+    --accent-2: #fed6e3;
+    
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8f9fa;
+    --bg-tertiary: #f0f0f0;
+    
+    --text-primary: #2c3e50;
+    --text-secondary: #666666;
+    --text-tertiary: #999999;
+    
+    --border-color: #e0e0e0;
+    --shadow: 0 5px 15px rgba(102, 126, 234, 0.15);
+    --shadow-lg: 0 15px 35px rgba(102, 126, 234, 0.2);
+    
+    --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    --gradient-3: linear-gradient(135deg, #667eea 0%, #f093fb 100%);
+}
+
+body.theme-purple.dark-mode {
+    --bg-primary: #0d0d0d;
+    --bg-secondary: #1a1a1a;
+    --bg-tertiary: #2a2a2a;
+    --text-primary: #ffffff;
+    --text-secondary: #cccccc;
+    --text-tertiary: #999999;
+    --border-color: #333333;
+    --shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+/* ============================================
+   THEME 2: OCEAN BLUE
+   ============================================ */
+:root.theme-ocean {
+    --primary-color: #0084ff;
+    --secondary-color: #00d4ff;
+    --tertiary-color: #00e5ff;
+    --accent-1: #1e90ff;
+    --accent-2: #87ceeb;
+    
+    --bg-primary: #ffffff;
+    --bg-secondary: #f0f8ff;
+    --bg-tertiary: #e0f4ff;
+    
+    --text-primary: #001a4d;
+    --text-secondary: #004d99;
+    --text-tertiary: #0080cc;
+    
+    --border-color: #b3d9ff;
+    --shadow: 0 5px 15px rgba(0, 132, 255, 0.15);
+    --shadow-lg: 0 15px 35px rgba(0, 212, 255, 0.2);
+    
+    --gradient-1: linear-gradient(135deg, #0084ff 0%, #00d4ff 100%);
+    --gradient-2: linear-gradient(135deg, #1e90ff 0%, #87ceeb 100%);
+    --gradient-3: linear-gradient(135deg, #0084ff 0%, #00e5ff 100%);
+}
+
+body.theme-ocean.dark-mode {
+    --bg-primary: #001a33;
+    --bg-secondary: #003d66;
+    --bg-tertiary: #005299;
+    --text-primary: #e6f3ff;
+    --text-secondary: #b3d9ff;
+    --text-tertiary: #80b3ff;
+    --border-color: #0066cc;
+}
+
+/* ============================================
+   THEME 3: SUNSET
+   ============================================ */
+:root.theme-sunset {
+    --primary-color: #ff6b6b;
+    --secondary-color: #ff8e53;
+    --tertiary-color: #ffa502;
+    --accent-1: #ff6b9d;
+    --accent-2: #ffd93d;
+    
+    --bg-primary: #ffffff;
+    --bg-secondary: #fff5f0;
+    --bg-tertiary: #ffe8e0;
+    
+    --text-primary: #5a2e2e;
+    --text-secondary: #8b4513;
+    --text-tertiary: #cc6633;
+    
+    --border-color: #ffcc99;
+    --shadow: 0 5px 15px rgba(255, 107, 107, 0.15);
+    --shadow-lg: 0 15px 35px rgba(255, 142, 83, 0.2);
+    
+    --gradient-1: linear-gradient(135deg, #ff6b6b 0%, #ffa502 100%);
+    --gradient-2: linear-gradient(135deg, #ff8e53 0%, #ff6b9d 100%);
+    --gradient-3: linear-gradient(135deg, #ff6b6b 0%, #ffd93d 100%);
+}
+
+body.theme-sunset.dark-mode {
+    --bg-primary: #2a1a15;
+    --bg-secondary: #4a2e27;
+    --bg-tertiary: #664033;
+    --text-primary: #ffccaa;
+    --text-secondary: #ff9966;
+    --text-tertiary: #ff7733;
+    --border-color: #ff6633;
+}
+
+/* ============================================
+   THEME 4: FOREST GREEN
+   ============================================ */
+:root.theme-forest {
+    --primary-color: #2ecc71;
+    --secondary-color: #27ae60;
+    --tertiary-color: #16a085;
+    --accent-1: #1abc9c;
+    --accent-2: #52c41a;
+    
+    --bg-primary: #ffffff;
+    --bg-secondary: #f0fdf4;
+    --bg-tertiary: #e6f9f0;
+    
+    --text-primary: #1a4d2e;
+    --text-secondary: #2d6a4f;
+    --text-tertiary: #40916c;
+    
+    --border-color: #95d5b2;
+    --shadow: 0 5px 15px rgba(46, 204, 113, 0.15);
+    --shadow-lg: 0 15px 35px rgba(39, 174, 96, 0.2);
+    
+    --gradient-1: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+    --gradient-2: linear-gradient(135deg, #1abc9c 0%, #52c41a 100%);
+    --gradient-3: linear-gradient(135deg, #2ecc71 0%, #1abc9c 100%);
+}
+
+body.theme-forest.dark-mode {
+    --bg-primary: #1b3a2e;
+    --bg-secondary: #2d5a47;
+    --bg-tertiary: #3d7a5f;
+    --text-primary: #b7e4c7;
+    --text-secondary: #95d5b2;
+    --text-tertiary: #74c69d;
+    --border-color: #52b788;
+}
+
+/* ============================================
+   THEME 5: CYBERPUNK NEON
+   ============================================ */
+:root.theme-cyberpunk {
+    --primary-color: #ff006e;
+    --secondary-color: #8338ec;
+    --tertiary-color: #3a86ff;
+    --accent-1: #fb5607;
+    --accent-2: #ffbe0b;
+    
+    --bg-primary: #0a0e27;
+    --bg-secondary: #141429;
+    --bg-tertiary: #1a1a2e;
+    
+    --text-primary: #00ff88;
+    --text-secondary: #00ffff;
+    --text-tertiary: #ff00ff;
+    
+    --border-color: #ff006e;
+    --shadow: 0 5px 15px rgba(255, 0, 110, 0.3);
+    --shadow-lg: 0 15px 35px rgba(131, 56, 236, 0.4);
+    
+    --gradient-1: linear-gradient(135deg, #ff006e 0%, #8338ec 100%);
+    --gradient-2: linear-gradient(135deg, #3a86ff 0%, #ff006e 100%);
+    --gradient-3: linear-gradient(135deg, #8338ec 0%, #ffbe0b 100%);
+}
+
+body.theme-cyberpunk.dark-mode {
+    --bg-primary: #0a0e27;
+    --bg-secondary: #141429;
+    --bg-tertiary: #1a1a2e;
+    --text-primary: #00ff88;
+    --text-secondary: #00ffff;
+    --text-tertiary: #ff00ff;
+}
+
+/* ============================================
+   THEME 6: CORAL DREAM
+   ============================================ */
+:root.theme-coral {
+    --primary-color: #ff7675;
+    --secondary-color: #ff5c93;
+    --tertiary-color: #ff4d4f;
+    --accent-1: #ffa940;
+    --accent-2: #faad14;
+    
+    --bg-primary: #ffffff;
+    --bg-secondary: #fff7f6;
+    --bg-tertiary: #ffe8e6;
+    
+    --text-primary: #7a2c2c;
+    --text-secondary: #a64040;
+    --text-tertiary: #d46a6a;
+    
+    --border-color: #ffb3b0;
+    --shadow: 0 5px 15px rgba(255, 118, 117, 0.15);
+    --shadow-lg: 0 15px 35px rgba(255, 92, 147, 0.2);
+    
+    --gradient-1: linear-gradient(135deg, #ff7675 0%, #ff5c93 100%);
+    --gradient-2: linear-gradient(135deg, #ffa940 0%, #ff4d4f 100%);
+    --gradient-3: linear-gradient(135deg, #ff5c93 0%, #faad14 100%);
+}
+
+body.theme-coral.dark-mode {
+    --bg-primary: #2c1515;
+    --bg-secondary: #4a2626;
+    --bg-tertiary: #663333;
+    --text-primary: #ffb3b0;
+    --text-secondary: #ff8a87;
+    --text-tertiary: #ff6b69;
+    --border-color: #ff5c93;
+}
+
+/* ============================================
+   THEME 7: MINT FRESH
+   ============================================ */
+:root.theme-mint {
+    --primary-color: #00d4aa;
+    --secondary-color: #00c9a7;
+    --tertiary-color: #13c2c2;
+    --accent-1: #1890ff;
+    --accent-2: #52c41a;
+    
+    --bg-primary: #ffffff;
+    --bg-secondary: #f6ffed;
+    --bg-tertiary: #f0fff0;
+    
+    --text-primary: #165b33;
+    --text-secondary: #237804;
+    --text-tertiary: #389e0d;
+    
+    --border-color: #b7eb8f;
+    --shadow: 0 5px 15px rgba(0, 212, 170, 0.15);
+    --shadow-lg: 0 15px 35px rgba(19, 194, 194, 0.2);
+    
+    --gradient-1: linear-gradient(135deg, #00d4aa 0%, #13c2c2 100%);
+    --gradient-2: linear-gradient(135deg, #1890ff 0%, #52c41a 100%);
+    --gradient-3: linear-gradient(135deg, #00c9a7 0%, #00d4aa 100%);
+}
+
+body.theme-mint.dark-mode {
+    --bg-primary: #162312;
+    --bg-secondary: #274916;
+    --bg-tertiary: #3c5c1a;
+    --text-primary: #b7eb8f;
+    --text-secondary: #95de64;
+    --text-tertiary: #69c0ff;
+    --border-color: #52c41a;
+}
+
+/* ============================================
+   THEME 8: ROYAL PURPLE
+   ============================================ */
+:root.theme-royal {
+    --primary-color: #722ed1;
+    --secondary-color: #9254de;
+    --tertiary-color: #b37feb;
+    --accent-1: #eb2f96;
+    --accent-2: #13c2c2;
+    
+    --bg-primary: #ffffff;
+    --bg-secondary: #f9f0ff;
+    --bg-tertiary: #f0e6ff;
+    
+    --text-primary: #531dab;
+    --text-secondary: #7c3aed;
+    --text-tertiary: #a855f7;
+    
+    --border-color: #d3afd3;
+    --shadow: 0 5px 15px rgba(114, 46, 209, 0.15);
+    --shadow-lg: 0 15px 35px rgba(146, 84, 222, 0.2);
+    
+    --gradient-1: linear-gradient(135deg, #722ed1 0%, #9254de 100%);
+    --gradient-2: linear-gradient(135deg, #b37feb 0%, #eb2f96 100%);
+    --gradient-3: linear-gradient(135deg, #722ed1 0%, #13c2c2 100%);
+}
+
+body.theme-royal.dark-mode {
+    --bg-primary: #1a0033;
+    --bg-secondary: #330066;
+    --bg-tertiary: #4d0099;
+    --text-primary: #d3afd3;
+    --text-secondary: #c084fc;
+    --text-tertiary: #a78bfa;
+    --border-color: #9254de;
+}
+
+/* ============================================
+   UNIVERSAL THEME STYLES
+   ============================================ */
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: all 0.3s ease;
+}
+
+.custom-navbar {
+    background: var(--gradient-1) !important;
+    box-shadow: var(--shadow-lg);
+}
+
+.hero-section {
+    background: var(--gradient-1);
+}
+
+.stat-card {
+    background: var(--bg-primary);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
+}
+
+.stat-card:hover {
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-color);
+}
+
+.project-card {
+    background: var(--bg-primary);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
+}
+
+.project-card:hover {
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-color);
+}
+
+.service-card {
+    background: var(--bg-primary);
+    box-shadow: var(--shadow);
+    border-left: 4px solid var(--primary-color);
+}
+
+.service-card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-10px);
+}
+
+.skill-bar {
+    color: var(--text-primary);
+}
+
+.progress-bar-fill {
+    background: var(--gradient-1) !important;
+}
+
+.btn-primary {
+    background: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+}
+
+.btn-primary:hover {
+    background: var(--secondary-color) !important;
+    border-color: var(--secondary-color) !important;
+}
+
+.section-title {
+    color: var(--text-primary);
+}
+
+.section-title::after {
+    background: var(--gradient-1) !important;
+}
+
+.footer {
+    background: var(--gradient-1) !important;
+}
+
+.theme-badge {
+    background: var(--gradient-1) !important;
+}
+
+.glow-button {
+    background: white !important;
+    color: var(--primary-color) !important;
+}
+
+.contact-info-icon {
+    background: var(--gradient-1) !important;
+}
+
+.achievement-item {
+    background: var(--gradient-1) !important;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25) !important;
+}
+
+.social-btn:hover {
+    background: var(--gradient-1) !important;
+}
+
+/* Link colors based on theme */
+a {
+    color: var(--primary-color);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--secondary-color);
+}
+
+/* Text colors */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-primary);
+}
+
+p {
+    color: var(--text-secondary);
+}
+
+small {
+    color: var(--text-tertiary);
+}
+
+/* Border colors */
+hr {
+    border-color: var(--border-color);
+}
+
+input, textarea, select {
+    border-color: var(--border-color);
+    color: var(--text-primary);
+    background: var(--bg-secondary);
+}
+
+input::placeholder, textarea::placeholder {
+    color: var(--text-tertiary);
+}
+
+/* Theme-specific adjustments */
+.tech-tag {
+    background: var(--bg-secondary);
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.timeline-marker {
+    background: var(--gradient-1) !important;
+}
+
+.resume-section-title {
+    color: var(--primary-color);
+    border-bottom-color: var(--primary-color);
+}
+
+.resume-section-title::before {
+    background: var(--secondary-color);
+}
+
+.skill-item {
+    background: var(--bg-secondary);
+    color: var(--primary-color);
+    border: 1px solid var(--border-color);
+}
+
+/* Smooth transitions for theme change */
+* {
+    transition: background-color 0.3s ease, 
+                color 0.3s ease, 
+                border-color 0.3s ease,
+                box-shadow 0.3s ease !important;
+}

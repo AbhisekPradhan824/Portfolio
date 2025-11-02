@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Abhisek Pradhan</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top custom-navbar">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="brand-icon">◄ AP ►</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                
+                <!-- Theme & Dark Mode Buttons -->
+                <div class="navbar-controls ms-3" style="display: flex; gap: 8px;">
+                    <!-- Theme Switcher (Added by JS) -->
+                    <!-- Dark Mode Toggle -->
+                    <button id="themeToggle" class="btn btn-outline-light" 
+                        style="padding: 0.5rem 0.75rem; border-radius: 50%; width: 45px; height: 45px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="about-section py-5">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <!-- Profile Image -->
+                <div class="col-lg-4 col-md-6 mb-4 text-center">
+                    <div class="profile-image-container">
+                        <img src="images/profile-pic.jpg" alt="Abhisek Pradhan" class="profile-image">
+                        <div class="image-border"></div>
+                    </div>
+                </div>
+
+                <!-- About Content -->
+                <div class="col-lg-8 col-md-6">
+                    <h1 class="section-title mb-4">About Me</h1>
+                    <p class="lead mb-3">
+                        Hi! I'm <span class="highlight">Abhisek Pradhan</span>, a passionate Full Stack Java Developer with a B.Tech degree in Electronics and Communication Engineering from Sambalpur University Institute of Information Technology (2024).
+                    </p>
+                    <p class="mb-3">
+                        I'm driven by the desire to create innovative, scalable web applications that solve real-world problems. With expertise in Java, Spring Boot, React, Angular, and Oracle Database, I combine technical excellence with creative problem-solving.
+                    </p>
+                    <p class="mb-4">
+                        My journey in tech started with a curiosity about how things work, which evolved into a passion for building full-stack applications. I believe in continuous learning and staying updated with the latest technologies in the DevOps and Cloud ecosystem.
+                    </p>
+
+                    <!-- Education Timeline -->
+                    <div class="education-timeline">
+                        <h3 class="mb-4">Education & Journey</h3>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-marker">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="timeline-content">
+                                <h5>B.Tech in Electronics and Communication Engineering</h5>
+                                <p class="mb-1"><strong>Sambalpur University Institute of Information Technology</strong></p>
+                                <p class="text-muted">Graduated: 2024</p>
+                                <p>CGPA: 7.5/10</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-marker">
+                                <i class="fas fa-school"></i>
+                            </div>
+                            <div class="timeline-content">
+                                <h5>High School (XII)</h5>
+                                <p class="mb-1"><strong>Tetrahedron Higher Secondary School</strong></p>
+                                <p class="text-muted">Graduated: 2020</p>
+                                <p>Percentage: 85%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- What I Do Section -->
+            <div class="row mt-5">
+                <h2 class="section-title mb-5">What I Do</h2>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h5>Full Stack Development</h5>
+                        <p>Building complete web applications with Java Spring Boot backend and React/Angular frontend.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h5>Database Design</h5>
+                        <p>Designing and optimizing Oracle databases for high-performance applications.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h5>Cloud Deployment</h5>
+                        <p>Deploying applications on AWS with proper CI/CD pipelines and DevOps practices.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h5>Responsive Design</h5>
+                        <p>Creating beautiful, responsive UI/UX that works seamlessly across all devices.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-puzzle-piece"></i>
+                        </div>
+                        <h5>Problem Solving</h5>
+                        <p>Tackling complex technical challenges with efficient and scalable solutions.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h5>Continuous Learning</h5>
+                        <p>Always exploring new technologies and best practices in web development.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Achievements -->
+            <div class="row mt-5">
+                <h2 class="section-title mb-5">Achievements & Highlights</h2>
+                <div class="col-md-12">
+                    <div class="achievements-container">
+                        <div class="achievement-item">
+                            <i class="fas fa-star"></i>
+                            <p>5+ Full Stack Projects Completed</p>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="fas fa-code"></i>
+                            <p>Proficient in Java, Spring Boot, React & Angular</p>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="fas fa-database"></i>
+                            <p>Expert in Oracle Database Design & Optimization</p>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <p>AWS Certified Cloud Practitioner (Learning)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2024 Abhisek Pradhan. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="footer-links">
+                        <a href="https://linkedin.com/in/abhisekpradhan" target="_blank">LinkedIn</a>
+                        <a href="https://github.com/abhisekpradhan" target="_blank">GitHub</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/theme-toggle.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/scroll-effects.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+{
+  "themes": [
+    {
+      "id": "purple",
+      "name": "Purple Gradient",
+      "icon": "🟣",
+      "colors": {
+        "primary": "#667eea",
+        "secondary": "#764ba2",
+        "tertiary": "#f093fb",
+        "accent1": "#a8edea",
+        "accent2": "#fed6e3"
+      },
+      "description": "Modern and professional gradient design",
+      "category": "professional"
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean Blue",
+      "icon": "🌊",
+      "colors": {
+        "primary": "#0084ff",
+        "secondary": "#00d4ff",
+        "tertiary": "#00e5ff",
+        "accent1": "#1e90ff",
+        "accent2": "#87ceeb"
+      },
+      "description": "Fresh and calming ocean-inspired colors",
+      "category": "cool"
+    },
+    {
+      "id": "sunset",
+      "name": "Sunset",
+      "icon": "🌅",
+      "colors": {
+        "primary": "#ff6b6b",
+        "secondary": "#ff8e53",
+        "tertiary": "#ffa502",
+        "accent1": "#ff6b9d",
+        "accent2": "#ffd93d"
+      },
+      "description": "Warm and vibrant sunset palette",
+      "category": "warm"
+    },
+    {
+      "id": "forest",
+      "name": "Forest Green",
+      "icon": "🌲",
+      "colors": {
+        "primary": "#2ecc71",
+        "secondary": "#27ae60",
+        "tertiary": "#16a085",
+        "accent1": "#1abc9c",
+        "accent2": "#52c41a"
+      },
+      "description": "Natural and eco-friendly green theme",
+      "category": "natural"
+    },
+    {
+      "id": "cyberpunk",
+      "name": "Cyberpunk",
+      "icon": "⚡",
+      "colors": {
+        "primary": "#ff006e",
+        "secondary": "#8338ec",
+        "tertiary": "#3a86ff",
+        "accent1": "#fb5607",
+        "accent2": "#ffbe0b"
+      },
+      "description": "Bold and futuristic neon aesthetics",
+      "category": "bold"
+    },
+    {
+      "id": "coral",
+      "name": "Coral Dream",
+      "icon": "🪸",
+      "colors": {
+        "primary": "#ff7675",
+        "secondary": "#ff5c93",
+        "tertiary": "#ff4d4f",
+        "accent1": "#ffa940",
+        "accent2": "#faad14"
+      },
+      "description": "Soft and dreamy coral tones",
+      "category": "soft"
+    },
+    {
+      "id": "mint",
+      "name": "Mint Fresh",
+      "icon": "🌿",
+      "colors": {
+        "primary": "#00d4aa",
+        "secondary": "#00c9a7",
+        "tertiary": "#13c2c2",
+        "accent1": "#1890ff",
+        "accent2": "#52c41a"
+      },
+      "description": "Fresh and clean mint green palette",
+      "category": "fresh"
+    },
+    {
+      "id": "royal",
+      "name": "Royal Purple",
+      "icon": "👑",
+      "colors": {
+        "primary": "#722ed1",
+        "secondary": "#9254de",
+        "tertiary": "#b37feb",
+        "accent1": "#eb2f96",
+        "accent2": "#13c2c2"
+      },
+      "description": "Elegant and sophisticated purple design",
+      "category": "elegant"
+    }
+  ],
+  "categories": [
+    "professional",
+    "cool",
+    "warm",
+    "natural",
+    "bold",
+    "soft",
+    "fresh",
+    "elegant"
+  ],
+  "features": {
+    "darkMode": true,
+    "customTheme": true,
+    "themeAnimation": true,
+    "autoTheme": false,
+    "scheduleTheme": false
+  }
+}

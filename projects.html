@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Abhisek Pradhan</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <style>
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+
+        .filter-btn {
+            padding: 0.5rem 1.5rem;
+            border: 2px solid #007bff;
+            background: transparent;
+            color: #007bff;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .filter-btn.active {
+            background: #007bff;
+            color: white;
+        }
+
+        .filter-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card-full {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .dark-mode .project-card-full {
+            background: #2a2a2a;
+        }
+
+        .project-card-full:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 123, 255, 0.2);
+        }
+
+        .project-img-wrapper {
+            position: relative;
+            overflow: hidden;
+            height: 200px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .project-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .project-card-full:hover .project-img-wrapper img {
+            transform: scale(1.1);
+        }
+
+        .project-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #ff6b6b;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .project-content {
+            padding: 1.5rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+
+        .dark-mode .project-title {
+            color: #fff;
+        }
+
+        .project-date {
+            font-size: 0.85rem;
+            color: #999;
+            margin-bottom: 1rem;
+        }
+
+        .project-description {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+            flex-grow: 1;
+        }
+
+        .dark-mode .project-description {
+            color: #ccc;
+        }
+
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .tech-tag {
+            background: #e8f4f8;
+            color: #0066cc;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .dark-mode .tech-tag {
+            background: #333;
+            color: #88ccff;
+        }
+
+        .project-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .project-link {
+            flex: 1;
+            padding: 0.7rem;
+            border-radius: 8px;
+            text-decoration: none;
+            text-align: center;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .project-link-primary {
+            background: #007bff;
+            color: white;
+        }
+
+        .project-link-primary:hover {
+            background: #0056b3;
+        }
+
+        .project-link-secondary {
+            background: #e0e0e0;
+            color: #333;
+        }
+
+        .dark-mode .project-link-secondary {
+            background: #444;
+            color: #fff;
+        }
+
+        .project-link-secondary:hover {
+            background: #d0d0d0;
+        }
+
+        .project-stats {
+            display: flex;
+            justify-content: space-around;
+            padding: 1rem;
+            border-top: 1px solid #eee;
+            background: #f8f9fa;
+            font-size: 0.9rem;
+        }
+
+        .dark-mode .project-stats {
+            border-top-color: #444;
+            background: #1f1f1f;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-icon {
+            font-size: 1.2rem;
+            color: #007bff;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-value {
+            font-weight: 700;
+            color: #333;
+        }
+
+        .dark-mode .stat-value {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top custom-navbar">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="brand-icon">◄ AP ►</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                
+                <!-- Theme & Dark Mode Buttons -->
+                <div class="navbar-controls ms-3" style="display: flex; gap: 8px;">
+                    <!-- Theme Switcher (Added by JS) -->
+                    <!-- Dark Mode Toggle -->
+                    <button id="themeToggle" class="btn btn-outline-light" 
+                        style="padding: 0.5rem 0.75rem; border-radius: 50%; width: 45px; height: 45px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Projects Section -->
+    <section class="projects-section py-5">
+        <div class="container">
+            <h1 class="section-title mb-5">My Projects</h1>
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="java">Java/Spring Boot</button>
+                <button class="filter-btn" data-filter="react">React</button>
+                <button class="filter-btn" data-filter="angular">Angular</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="project-grid">
+                <!-- Project 1 -->
+                <div class="project-card-full" data-category="fullstack java">
+                    <div class="project-img-wrapper">
+                        <img src="images/projects/project1.jpg" alt="E-Commerce Platform">
+                        <span class="project-badge">Featured</span>
+                    </div>
+                    <div class="project-content">
+                        <h5 class="project-title">E-Commerce Platform</h5>
+                        <p class="project-date"><i class="fas fa-calendar"></i> March 2024</p>
+                        <p class="project-description">
+                            A complete e-commerce solution with user authentication, product catalog, shopping cart, and payment integration. Features admin dashboard for inventory management.
+                        </p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Oracle</span>
+                            <span class="tech-tag">REST API</span>
+                        </div>
+                    </div>
+                    <div class="project-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-code"></i></span>
+                            <span class="stat-value">5000+</span>
+                            <p>Lines of Code</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-clock"></i></span>
+                            <span class="stat-value">2 Months</span>
+                            <p>Duration</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-user"></i></span>
+                            <span class="stat-value">Solo</span>
+                            <p>Team Size</p>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/abhisekpradhan/ecommerce" target="_blank" class="project-link project-link-primary">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" class="project-link project-link-secondary">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card-full" data-category="angular java">
+                    <div class="project-img-wrapper" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <img src="images/projects/project2.jpg" alt="Task Management App">
+                    </div>
+                    <div class="project-content">
+                        <h5 class="project-title">Task Management System</h5>
+                        <p class="project-date"><i class="fas fa-calendar"></i> February 2024</p>
+                        <p class="project-description">
+                            Angular-based task management application with real-time updates, team collaboration features, and advanced filtering. Integrated with Spring Boot backend.
+                        </p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">WebSocket</span>
+                        </div>
+                    </div>
+                    <div class="project-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-code"></i></span>
+                            <span class="stat-value">3500+</span>
+                            <p>Lines of Code</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-clock"></i></span>
+                            <span class="stat-value">6 Weeks</span>
+                            <p>Duration</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-user"></i></span>
+                            <span class="stat-value">Team</span>
+                            <p>3 Members</p>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/abhisekpradhan/task-management" target="_blank" class="project-link project-link-primary">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" class="project-link project-link-secondary">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card-full" data-category="react java">
+                    <div class="project-img-wrapper" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <img src="images/projects/project3.jpg" alt="Blog Platform">
+                    </div>
+                    <div class="project-content">
+                        <h5 class="project-title">Blog Publishing Platform</h5>
+                        <p class="project-date"><i class="fas fa-calendar"></i> January 2024</p>
+                        <p class="project-description">
+                            A medium-like blogging platform with rich text editor, comment system, user profiles, and recommendation engine. SEO optimized and mobile-responsive.
+                        </p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Bootstrap</span>
+                            <span class="tech-tag">JWT</span>
+                        </div>
+                    </div>
+                    <div class="project-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-code"></i></span>
+                            <span class="stat-value">4000+</span>
+                            <p>Lines of Code</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-clock"></i></span>
+                            <span class="stat-value">8 Weeks</span>
+                            <p>Duration</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-user"></i></span>
+                            <span class="stat-value">Solo</span>
+                            <p>Team Size</p>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/abhisekpradhan/blog-platform" target="_blank" class="project-link project-link-primary">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" class="project-link project-link-secondary">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card-full" data-category="java fullstack">
+                    <div class="project-img-wrapper" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <img src="images/projects/project1.jpg" alt="User Management System">
+                    </div>
+                    <div class="project-content">
+                        <h5 class="project-title">User Management System</h5>
+                        <p class="project-date"><i class="fas fa-calendar"></i> December 2023</p>
+                        <p class="project-description">
+                            Enterprise-level user management system with role-based access control, audit logging, and comprehensive admin dashboard. Highly scalable architecture.
+                        </p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Spring Security</span>
+                            <span class="tech-tag">Oracle</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Docker</span>
+                        </div>
+                    </div>
+                    <div class="project-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-code"></i></span>
+                            <span class="stat-value">6000+</span>
+                            <p>Lines of Code</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-clock"></i></span>
+                            <span class="stat-value">3 Months</span>
+                            <p>Duration</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-user"></i></span>
+                            <span class="stat-value">Team</span>
+                            <p>4 Members</p>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/abhisekpradhan/user-management" target="_blank" class="project-link project-link-primary">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" class="project-link project-link-secondary">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card-full" data-category="react java">
+                    <div class="project-img-wrapper" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <img src="images/projects/project2.jpg" alt="Stock Management App">
+                    </div>
+                    <div class="project-content">
+                        <h5 class="project-title">Stock Management App</h5>
+                        <p class="project-date"><i class="fas fa-calendar"></i> November 2023</p>
+                        <p class="project-description">
+                            Real-time stock tracking application with live market data, portfolio analytics, and investment recommendations. Built with real-time WebSocket updates.
+                        </p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">WebSocket</span>
+                            <span class="tech-tag">Chart.js</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                    </div>
+                    <div class="project-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-code"></i></span>
+                            <span class="stat-value">4500+</span>
+                            <p>Lines of Code</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-clock"></i></span>
+                            <span class="stat-value">10 Weeks</span>
+                            <p>Duration</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-user"></i></span>
+                            <span class="stat-value">Solo</span>
+                            <p>Team Size</p>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/abhisekpradhan/stock-app" target="_blank" class="project-link project-link-primary">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" class="project-link project-link-secondary">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card-full" data-category="fullstack java angular">
+                    <div class="project-img-wrapper" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);">
+                        <img src="images/projects/project3.jpg" alt="Hospital Management">
+                    </div>
+                    <div class="project-content">
+                        <h5 class="project-title">Hospital Management System</h5>
+                        <p class="project-date"><i class="fas fa-calendar"></i> October 2023</p>
+                        <p class="project-description">
+                            Comprehensive hospital management system with patient records, appointment scheduling, billing, and medical reports. HIPAA compliant with role-based access.
+                        </p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">Oracle</span>
+                            <span class="tech-tag">JPA</span>
+                        </div>
+                    </div>
+                    <div class="project-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-code"></i></span>
+                            <span class="stat-value">8000+</span>
+                            <p>Lines of Code</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-clock"></i></span>
+                            <span class="stat-value">4 Months</span>
+                            <p>Duration</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon"><i class="fas fa-user"></i></span>
+                            <span class="stat-value">Team</span>
+                            <p>5 Members</p>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/abhisekpradhan/hospital-mgmt" target="_blank" class="project-link project-link-primary">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" class="project-link project-link-secondary">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2024 Abhisek Pradhan. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="footer-links">
+                        <a href="https://linkedin.com/in/abhisekpradhan" target="_blank">LinkedIn</a>
+                        <a href="https://github.com/abhisekpradhan" target="_blank">GitHub</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/theme-toggle.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/scroll-effects.js"></script>
+
+    <script>
+        // Project Filter
+        $(document).ready(function() {
+            $('.filter-btn').click(function() {
+                $('.filter-btn').removeClass('active');
+                $(this).addClass('active');
+
+                const filterValue = $(this).data('filter');
+
+                if (filterValue === 'all') {
+                    $('.project-card-full').show();
+                } else {
+                    $('.project-card-full').hide();
+                    $('.project-card-full[data-category*="' + filterValue + '"]').show();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

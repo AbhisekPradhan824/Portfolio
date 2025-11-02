@@ -1,0 +1,254 @@
+/* ============================================
+   ADVANCED DARK MODE WITH THEMES
+   ============================================ */
+
+/* Base Dark Mode */
+body.dark-mode {
+    transition: all 0.5s ease;
+}
+
+/* PURPLE THEME - DARK MODE */
+body.theme-purple.dark-mode {
+    --bg-primary: #0a0a1a;
+    --bg-secondary: #141428;
+    --bg-tertiary: #1e1e3f;
+    --text-primary: #e8e8ff;
+    --text-secondary: #b8b8dd;
+    --text-tertiary: #8888bb;
+    --border-color: #404070;
+    --shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* OCEAN THEME - DARK MODE */
+body.theme-ocean.dark-mode {
+    --bg-primary: #001a33;
+    --bg-secondary: #003d66;
+    --bg-tertiary: #005299;
+    --text-primary: #e6f3ff;
+    --text-secondary: #b3d9ff;
+    --text-tertiary: #80b3ff;
+    --border-color: #0066cc;
+    --shadow: 0 5px 15px rgba(0, 132, 255, 0.4);
+}
+
+/* SUNSET THEME - DARK MODE */
+body.theme-sunset.dark-mode {
+    --bg-primary: #2a1515;
+    --bg-secondary: #4a2e27;
+    --bg-tertiary: #664033;
+    --text-primary: #ffccaa;
+    --text-secondary: #ff9966;
+    --text-tertiary: #ff7733;
+    --border-color: #ff6633;
+    --shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+}
+
+/* FOREST THEME - DARK MODE */
+body.theme-forest.dark-mode {
+    --bg-primary: #1a2e1f;
+    --bg-secondary: #2d5a47;
+    --bg-tertiary: #3d7a5f;
+    --text-primary: #b7e4c7;
+    --text-secondary: #95d5b2;
+    --text-tertiary: #74c69d;
+    --border-color: #52b788;
+    --shadow: 0 5px 15px rgba(46, 204, 113, 0.4);
+}
+
+/* CYBERPUNK THEME - DARK MODE (Already defined) */
+body.theme-cyberpunk.dark-mode {
+    --bg-primary: #0a0e27;
+    --bg-secondary: #141429;
+    --bg-tertiary: #1a1a2e;
+    --text-primary: #00ff88;
+    --text-secondary: #00ffff;
+    --text-tertiary: #ff00ff;
+    --border-color: #ff006e;
+    --shadow: 0 5px 15px rgba(255, 0, 110, 0.5);
+}
+
+/* CORAL THEME - DARK MODE */
+body.theme-coral.dark-mode {
+    --bg-primary: #2c1515;
+    --bg-secondary: #4a2626;
+    --bg-tertiary: #663333;
+    --text-primary: #ffb3b0;
+    --text-secondary: #ff8a87;
+    --text-tertiary: #ff6b69;
+    --border-color: #ff5c93;
+    --shadow: 0 5px 15px rgba(255, 118, 117, 0.4);
+}
+
+/* MINT THEME - DARK MODE */
+body.theme-mint.dark-mode {
+    --bg-primary: #162312;
+    --bg-secondary: #274916;
+    --bg-tertiary: #3c5c1a;
+    --text-primary: #b7eb8f;
+    --text-secondary: #95de64;
+    --text-tertiary: #69c0ff;
+    --border-color: #52c41a;
+    --shadow: 0 5px 15px rgba(0, 212, 170, 0.4);
+}
+
+/* ROYAL THEME - DARK MODE */
+body.theme-royal.dark-mode {
+    --bg-primary: #1a0033;
+    --bg-secondary: #330066;
+    --bg-tertiary: #4d0099;
+    --text-primary: #d3afd3;
+    --text-secondary: #c084fc;
+    --text-tertiary: #a78bfa;
+    --border-color: #9254de;
+    --shadow: 0 5px 15px rgba(114, 46, 209, 0.4);
+}
+
+/* Dark Mode General Styles */
+body.dark-mode {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+body.dark-mode .custom-navbar {
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-mode .stat-card,
+body.dark-mode .project-card,
+body.dark-mode .service-card,
+body.dark-mode .contact-info-card {
+    background-color: var(--bg-secondary);
+    border-color: var(--border-color);
+}
+
+body.dark-mode .form-control {
+    background-color: var(--bg-tertiary);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+body.dark-mode .form-control::placeholder {
+    color: var(--text-tertiary);
+}
+
+body.dark-mode input, 
+body.dark-mode textarea, 
+body.dark-mode select {
+    background-color: var(--bg-tertiary);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+body.dark-mode .tech-tag,
+body.dark-mode .skill-item {
+    background-color: var(--bg-tertiary);
+    border-color: var(--border-color);
+}
+
+body.dark-mode code {
+    background-color: var(--bg-tertiary);
+    color: var(--text-primary);
+}
+
+body.dark-mode pre {
+    background-color: var(--bg-secondary);
+    border-color: var(--border-color);
+}
+
+body.dark-mode hr {
+    border-color: var(--border-color);
+    opacity: 0.5;
+}
+
+body.dark-mode .alert-info {
+    background-color: var(--bg-tertiary);
+    border-color: var(--border-color);
+    color: var(--text-secondary);
+}
+
+body.dark-mode .modal-content {
+    background-color: var(--bg-secondary);
+    border-color: var(--border-color);
+}
+
+body.dark-mode .modal-header,
+body.dark-mode .modal-footer {
+    border-color: var(--border-color);
+    background-color: var(--bg-tertiary);
+}
+
+body.dark-mode table {
+    color: var(--text-primary);
+}
+
+body.dark-mode thead {
+    background-color: var(--bg-tertiary);
+}
+
+body.dark-mode tbody tr {
+    border-bottom-color: var(--border-color);
+}
+
+body.dark-mode tbody tr:hover {
+    background-color: var(--bg-tertiary);
+}
+
+body.dark-mode .badge {
+    background: var(--gradient-1) !important;
+}
+
+/* Dark Mode Scrollbar */
+body.dark-mode::-webkit-scrollbar {
+    width: 12px;
+}
+
+body.dark-mode::-webkit-scrollbar-track {
+    background: var(--bg-secondary);
+}
+
+body.dark-mode::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 6px;
+}
+
+body.dark-mode::-webkit-scrollbar-thumb:hover {
+    background: var(--secondary-color);
+}
+
+/* Text Colors in Dark Mode */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+    color: var(--text-primary);
+}
+
+body.dark-mode p {
+    color: var(--text-secondary);
+}
+
+body.dark-mode small {
+    color: var(--text-tertiary);
+}
+
+body.dark-mode a {
+    color: var(--accent-1, var(--primary-color));
+}
+
+body.dark-mode a:hover {
+    color: var(--accent-2, var(--secondary-color));
+}
+
+/* Smooth Animation for Dark Mode Toggle */
+body {
+    transition: background-color 0.5s ease,
+                color 0.5s ease;
+}
+
+* {
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                border-color 0.3s ease;
+}

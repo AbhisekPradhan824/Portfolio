@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhisek Pradhan - Full Stack Java Developer</title>
+    
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top custom-navbar">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="brand-icon">◄ AP ►</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                
+                <!-- Theme & Dark Mode Buttons -->
+                <div class="navbar-controls ms-3" style="display: flex; gap: 8px;">
+                    <!-- Theme Switcher (Added by JS) -->
+                    <!-- Dark Mode Toggle -->
+                    <button id="themeToggle" class="btn btn-outline-light" 
+                        style="padding: 0.5rem 0.75rem; border-radius: 50%; width: 45px; height: 45px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="stars"></div>
+        <div class="container h-100">
+            <div class="row align-items-center h-100">
+                <!-- Left Side - Text Content -->
+                <div class="col-lg-6 col-md-12 hero-text">
+                    <div class="floating-text">
+                        <h1 class="hero-title">
+                            Hey, I'm <span class="gradient-text">Abhisek Pradhan</span>
+                        </h1>
+                        <p class="hero-subtitle">Full Stack Java Developer | Web Developer | Tech Enthusiast</p>
+                        
+                        <div class="typing-effect">
+                            <p>Building scalable web applications with <span class="highlight">Java, Spring Boot, React & Angular</span></p>
+                        </div>
+
+                        <div class="hero-buttons mt-4">
+                            <a href="contact.html" class="btn btn-primary btn-lg me-3 glow-button">
+                                <i class="fas fa-paper-plane"></i> Get In Touch
+                            </a>
+                            <a href="resume.html" class="btn btn-outline-primary btn-lg">
+                                <i class="fas fa-download"></i> Download Resume
+                            </a>
+                        </div>
+
+                        <!-- Social Links -->
+                        <div class="social-links mt-5">
+                            <a href="https://linkedin.com/in/abhisekpradhan" target="_blank" class="social-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="https://github.com/abhisekpradhan" target="_blank" class="social-icon">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="mailto:abhisek@example.com" class="social-icon">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="https://twitter.com/abhisekpradhan" target="_blank" class="social-icon">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side - Animated Illustration -->
+                <div class="col-lg-6 col-md-12 d-flex justify-content-center">
+                    <div class="floating-card">
+                        <div class="code-window">
+                            <div class="window-header">
+                                <span>● ● ●</span>
+                                <span>portfolio.java</span>
+                                <span>✕</span>
+                            </div>
+                            <pre><code class="code-snippet">
+<span class="keyword">public class</span> <span class="class-name">Abhisek</span> {
+    
+    <span class="keyword">private</span> String name = <span class="string">"Abhisek Pradhan"</span>;
+    <span class="keyword">private</span> String role = <span class="string">"Full Stack Developer"</span>;
+    <span class="keyword">private</span> String[] skills = {
+        <span class="string">"Java"</span>, <span class="string">"Spring Boot"</span>, 
+        <span class="string">"React"</span>, <span class="string">"Oracle"</span>
+    };
+
+    <span class="keyword">public void</span> buildAwesome() {
+        <span class="comment">// Creating innovative solutions</span>
+    }
+}
+                            </code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Down Animation -->
+        <div class="scroll-down-indicator">
+            <span>Scroll Down</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats Section -->
+    <section class="stats-section py-5">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="stat-card">
+                        <h3 class="stat-number">5+</h3>
+                        <p class="stat-label">Projects Completed</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="stat-card">
+                        <h3 class="stat-number">8+</h3>
+                        <p class="stat-label">Technologies</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="stat-card">
+                        <h3 class="stat-number">100%</h3>
+                        <p class="stat-label">Dedication</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="stat-card">
+                        <h3 class="stat-number">∞</h3>
+                        <p class="stat-label">Learning</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Preview -->
+    <section class="featured-section py-5">
+        <div class="container">
+            <h2 class="section-title mb-5">Featured Projects</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/projects/project1.jpg" alt="E-Commerce Platform">
+                            <div class="project-overlay">
+                                <a href="projects.html" class="view-btn">View Details</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h5>E-Commerce Platform</h5>
+                            <p>Java Spring Boot, React, Oracle Database</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/projects/project2.jpg" alt="Task Management App">
+                            <div class="project-overlay">
+                                <a href="projects.html" class="view-btn">View Details</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h5>Task Management App</h5>
+                            <p>Angular, Spring Boot, REST APIs</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/projects/project3.jpg" alt="Blog Platform">
+                            <div class="project-overlay">
+                                <a href="projects.html" class="view-btn">View Details</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h5>Blog Platform</h5>
+                            <p>Node.js, MongoDB, Bootstrap</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="projects.html" class="btn btn-primary btn-lg">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2024 Abhisek Pradhan. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="footer-links">
+                        <a href="https://linkedin.com/in/abhisekpradhan" target="_blank">LinkedIn</a>
+                        <a href="https://github.com/abhisekpradhan" target="_blank">GitHub</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Add before closing </body> tag -->
+<div style="position: fixed; bottom: 30px; right: 30px; z-index: 999;">
+    <a href="theme-preview.html" class="btn" 
+        style="
+            background: var(--gradient-1);
+            color: white;
+            padding: 12px 18px;
+            border-radius: 50px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 600;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        "
+        onmouseover="this.style.transform='scale(1.1)'; this.style.boxShadow='0 10px 25px rgba(0, 0, 0, 0.3)';"
+        onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 5px 15px rgba(0, 0, 0, 0.2)';">
+        <i class="fas fa-palette"></i> View All Themes
+    </a>
+</div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/theme-toggle.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/scroll-effects.js"></script>
+</body>
+</html>
