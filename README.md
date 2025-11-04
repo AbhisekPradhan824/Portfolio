@@ -77,16 +77,3 @@ Abhisek-Portfolio/
 └── README.md # This file
 
 
-## 🚀 Getting Started
-
-### Prerequisites
-- Modern web browser (Chrome, Firefox, Safari, Edge)
-- Text editor (VS Code recommended)
-- Git (optional, for version control)
-
-### Installation
-
-1. **Clone or Download**
-```bash
-git clone https://github.com/yourusername/Abhisek-Portfolio.git
-cd Abhisek-Portfolio
